@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "338626151257",
+    "firebase_url": "https://rodova-40a0a-default-rtdb.firebaseio.com",
+    "project_id": "rodova-40a0a",
+    "storage_bucket": "rodova-40a0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338626151257:android:9d52247a91efef24f9c248",
+        "android_client_info": {
+          "package_name": "com.example.rodova_mobileapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "338626151257-am13amj8n64q7jk4ourupkegal5i5ada.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEsTKTCdvGgS-OeR-iaMsdAJvNTuYLWqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "338626151257-am13amj8n64q7jk4ourupkegal5i5ada.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
